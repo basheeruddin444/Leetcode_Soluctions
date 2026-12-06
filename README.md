@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0142-linked-list-cycle-ii) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0085-maximal-rectangle) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0229-majority-element-ii) |
@@ -766,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0075-sort-colors) |
 | [0976-largest-perimeter-triangle](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
@@ -904,4 +908,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
