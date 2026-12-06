@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0268-missing-number) |
 | [0330-patching-array](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0330-patching-array) |
 | [0349-intersection-of-two-arrays](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0349-intersection-of-two-arrays) |
@@ -853,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
