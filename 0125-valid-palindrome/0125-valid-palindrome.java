@@ -1,23 +1,24 @@
 class Solution {
     public boolean isPalindrome(String s) {
-        s=s.toLowerCase();
-        StringBuilder str = new StringBuilder();
-        for(char ch : s.toCharArray())
-        {
-            if(ch>=97 && ch<=122 ||(ch>=48 && ch<=57))
-            {
-                 str.append(ch);
-            }
+        if (s.isEmpty()) {
+        	return true;
         }
-
-        int i=0;
-        int j=str.length()-1;
-        while(i<=j){
-            if(str.charAt(i)!=str.charAt(j)) return false;
-                i++;
-                j--;
-            
-
+        int start = 0;
+        int last = s.length() - 1;
+        while(start <= last) {
+        	char currFirst = s.charAt(start);
+        	char currLast = s.charAt(last);
+        	if (!Character.isLetterOrDigit(currFirst )) {
+        		start++;
+        	} else if(!Character.isLetterOrDigit(currLast)) {
+        		last--;
+        	} else {
+        		if (Character.toLowerCase(currFirst) != Character.toLowerCase(currLast)) {
+        			return false;
+        		}
+        		start++;
+        		last--;
+        	}
         }
         return true;
     }
