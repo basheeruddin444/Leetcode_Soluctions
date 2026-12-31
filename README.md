@@ -390,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0282-expression-add-operators) |
+| [0326-power-of-three](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0326-power-of-three) |
 | [0391-perfect-rectangle](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0391-perfect-rectangle) |
 | [0412-fizz-buzz](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -580,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0044-wildcard-matching) |
 | [0060-permutation-sequence](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0060-permutation-sequence) |
 | [0233-number-of-digit-one](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0233-number-of-digit-one) |
+| [0326-power-of-three](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/0326-power-of-three) |
 | [3483-unique-3-digit-even-numbers](https://github.com/basheeruddin444/Leetcode_Soluctions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Backtracking
 |  |
