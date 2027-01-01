@@ -1,10 +1,12 @@
 class Solution {
     public int missingNumber(int[] nums) {
         
-    int total_sum=0;
-    for(int num: nums) total_sum+=num;
-   int result =total_sum-((nums.length)*(nums.length+1)/2);
-   if(result<0)return result*-1;
-   else return result;
-}
+        int sum_array = 0;
+        for(int n : nums)
+        {
+            sum_array+=n; // sum_aray=prev+n
+        }
+       int actual= (nums.length*(nums.length+1))/2;
+       return actual-sum_array;
+    }
 }
